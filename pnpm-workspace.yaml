@@ -6,4 +6,7 @@ allowBuilds:
   esbuild: true
 
 patchedDependencies:
-  "@changesets/apply-release-plan@8.1.1": patches/@changesets__apply-release-plan@8.1.1.patch
+  # Delegates getChangelogEntry to .changeset/changelog.ts so Constate can render
+  # its custom changelog layout. Keep the key versionless so compatible updates
+  # reuse the patch and pnpm install fails loudly if upstream dist drifts.
+  "@changesets/apply-release-plan": patches/@changesets__apply-release-plan.patch
