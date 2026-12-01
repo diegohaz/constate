@@ -13,7 +13,7 @@ const config = {
     onlyUpdatePeerDependentsWhenOutOfRange: true,
   },
   bumpVersionsWithWorkspaceProtocolOnly: false,
-  prettier: false,
+  format: false,
   ignore: [],
   privatePackages: { version: false, tag: false },
 } as const;
