@@ -23,10 +23,10 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@changesets/apply-release-plan": "8.1.1",
-    "@changesets/cli": "3.0.3",
-    "@changesets/config": "4.0.1",
-    "@changesets/types": "7.0.0",
+    "@changesets/apply-release-plan": "8.2.0",
+    "@changesets/cli": "3.1.0",
+    "@changesets/config": "4.1.0",
+    "@changesets/types": "7.1.0",
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
