@@ -31,7 +31,7 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "husky": "9.1.7",
-    "jsdom": "31.1.0",
+    "jsdom": "31.2.0",
     "lint-staged": "17.7.0",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
