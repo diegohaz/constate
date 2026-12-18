@@ -28,7 +28,7 @@
     "@changesets/config": "4.1.0",
     "@changesets/types": "7.1.0",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "husky": "9.1.7",
     "jsdom": "31.3.0",
