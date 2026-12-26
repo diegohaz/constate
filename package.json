@@ -37,7 +37,7 @@
     "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000",
     "pkg-pr-new": "0.0.96",
-    "rolldown": "1.5.1",
+    "rolldown": "1.6.0",
     "rolldown-plugin-dts": "0.31.3",
     "typescript": "7.1.2",
     "vite": "8.4.5",
